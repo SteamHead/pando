@@ -45,7 +45,7 @@ between schools: **assets** (art, text, design files), **feedback**, **culture**
 (stories, games, words and places) and **ideas**. **Pando: Card Games** is the
 first project inside it, and is presented as a subset, never as the whole.
 
-The name comes from Pando, the aspen grove in Utah that looks like a forest and
+The name comes from Pando, the aspen grove in North America that looks like a forest and
 is one tree on a single root system.
 
 ### The first exchange: Astana and San Francisco
