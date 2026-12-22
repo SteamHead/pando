@@ -1,14 +1,16 @@
-# Seed Swap design
+# Pando design
 
-**The decision so far: Seed Swap starts as a teacher-run, asynchronous exchange
+**The decision so far: Pando is a project in which students at different schools
+exchange assets, feedback, culture and ideas. Its first project, Pando: Card
+Games, is a teacher-run, asynchronous exchange
 of card-game parts (card art and card text) between classes at different
 schools. A class opens slots in its own game, students elsewhere fill them, and
 the asking class chooses what to use. Nothing is scored, nothing submitted is
 thrown away, and children stay pseudonymous. Everything beyond card games is
 direction, not decision.**
 
-Recorded 2026-12-17 (manual), from planning conversations between October and
-December 2026. Nothing here has been tested in a classroom yet.
+Recorded 2026-12-17, updated 2026-12-22 (manual), from planning conversations
+between October and December 2026. Nothing here has been tested in a classroom yet.
 
 ---
 
@@ -17,7 +19,7 @@ December 2026. Nothing here has been tested in a classroom yet.
 Classes at different schools want to work together, but each school's
 messaging app only reaches its own students, parents and teachers. Today every
 handoff between schools goes through one person, and that person's free time
-decides how much collaboration happens. Seed Swap is meant to let the work
+decides how much collaboration happens. Pando is meant to let the work
 travel without a courier.
 
 It follows how SteamHead already teaches:
@@ -35,6 +37,38 @@ It is meant to supplement the school day (early finishers, stretch goals,
 semi-directed free choice), not to drive it.
 
 ## Decided
+
+### Pando is the project, card games are a part of it
+
+The tagline is "Collaborative projects across schools." Four things travel
+between schools: **assets** (art, text, design files), **feedback**, **culture**
+(stories, games, words and places) and **ideas**. **Pando: Card Games** is the
+first project inside it, and is presented as a subset, never as the whole.
+
+The name comes from Pando, the aspen grove in Utah that looks like a forest and
+is one tree on a single root system.
+
+### The first exchange: Astana and San Francisco
+
+The first exchange is planned between School-Lyceum No. 38, a public school in
+Astana that teaches in Kazakh, and SteamHead in San Francisco. No dates are set.
+
+- **The exchange comes before the software.** It is about students making things
+  for each other. Teachers may simply share files; parts of Pando are added if
+  they are ready, and the exchange does not depend on them.
+- **Kazakh translation is needed** for anything the school reads. Russian is
+  skipped for now.
+- **San Francisco schools and the school district are not named** in public
+  material, so that nothing implies they have endorsed the cooperation.
+
+### How cards are made
+
+Print on a standard colour printer, cut, and put each card in a clear plastic
+card sleeve. Nothing is posted between schools. Whether sleeves are easy to buy
+in each city still needs checking.
+
+A proposed card size, not yet tested, is 63×88 mm: it fits common trading-card
+sleeves, and nine cards fit on one sheet of either A4 or US Letter.
 
 ### Asynchronous first
 
@@ -125,7 +159,8 @@ the game is fun, not whether it is an art lesson.
   connect, share privately, and run the exchange. Students come later, inside
   a space their teachers control.
 - **Parents** can see their own child's work.
-- **Schools are never listed publicly.** Two schools that know each other
+- **The system never lists schools publicly.** (A partner school may be named on
+  the website as a partner, which is separate.) Two schools that know each other
   connect on purpose, for example by exchanging an invitation code by email.
 
 ### Language
@@ -148,8 +183,8 @@ In rough order:
 3. **Seeds.** Promises of future work exchanged between student groups,
    modelled on Grassroots Economics' commitment pooling (the Sarafu network).
    A seed is a commitment, not a reward. The earlier working name for these was
-   "Beans," and the project's earlier names were SHteamBeans and Networked
-   Students.
+   "Beans," and the project's earlier names were SHteamBeans, Networked
+   Students and Seed Swap.
 4. **AI help, each step approved by a teacher:**
    - matching classes, using class-level information only (grade, project type,
      timing), never a profile of a child;
@@ -182,10 +217,12 @@ In rough order:
 6. **US student-privacy law** (COPPA and FERPA) for any deployment that uses a
    commercial AI service.
 7. **File formats** that make card art and card text easy to print anywhere.
+8. **Language.** How an exchange works when two classes do not share one, and
+   whether cards carry both languages.
 
 ## Inspirations
 
 Grassroots Economics and Sarafu; Network School and *The Network State*;
 project-based learning; Scratch's remix culture; open-source pull requests;
-Cory Doctorow's *Walkaway*; and seed libraries and seed swaps, which give the
-project its name.
+Cory Doctorow's *Walkaway*; seed libraries and
+seed swaps; and Pando itself, which gives the project its name.
